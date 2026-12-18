@@ -31,9 +31,11 @@ ios/.symlinks/
 *.iml
 
 # =========================
-# macOS
+# macOS & Windows
 # =========================
 .DS_Store
+desktop.ini
+Thumbs.db
 
 # =========================
 # Logs

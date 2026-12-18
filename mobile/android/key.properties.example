@@ -1,0 +1,10 @@
+# Bu dosyayi "key.properties" adiyla kopyalayip kendi bilgilerinizi girin.
+# key.properties ve .jks dosyasi .gitignore'dadir; ASLA repoya eklemeyin.
+#
+# Anahtar olusturmak icin (bir kez):
+#   keytool -genkey -v -keystore %USERPROFILE%\eys-upload.jks -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+#
+storePassword=SIFRENIZ
+keyPassword=SIFRENIZ
+keyAlias=upload
+storeFile=C:\\Users\\KULLANICI\\eys-upload.jks

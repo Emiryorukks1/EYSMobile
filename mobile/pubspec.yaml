@@ -1,0 +1,42 @@
+name: mobile
+description: "EYS (Eğitim Yönetim Sistemi) Mobil Uygulaması"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI ve İkonlar
+  cupertino_icons: ^1.0.2
+
+  # State Management (Durum Yönetimi)
+  flutter_riverpod: ^2.4.9
+
+  # Routing (Sayfa Yönlendirmesi)
+  go_router: ^12.1.1
+
+  # Network (API İstekleri)
+  dio: ^5.4.0
+
+  # Yerel Veritabanı ve Yardımcılar
+  isar: ^3.1.0+1
+  path_provider: ^2.1.6
+  google_fonts: ^8.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^2.0.0
+
+  # Code Generator (Kod Üretici) Araçları
+  build_runner: ^2.4.7
+  isar_generator: ^3.1.0+1
+
+flutter:
+  uses-material-design: true
